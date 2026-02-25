@@ -2,6 +2,8 @@
 
 A full-stack modern E-Commerce application with a beautiful Glassmorphism design, built using React Native (Expo) and a robust Node.js backend powered by PostgreSQL and Prisma.
 
+> **🤖 For AI Coding Agents:** If you are an AI assistant tasked with continuing the development of this project, please read the `AGENT_CONTEXT.md` file located at the root directory before modifying any code. It contains the current state, architecture guidelines, and the next steps needed for development.
+
 ## 🏗️ Architecture Stack
 
 ### Frontend (Mobile & Web)
